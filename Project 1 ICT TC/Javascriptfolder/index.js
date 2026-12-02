@@ -12,20 +12,21 @@ function SwitchMode() {
         console.log("Set mode to lightmode")
     }
 }
+
 function ModeCheck() {
-  const element = document.body;
-  let Mode = localStorage.getItem("Dmode");
-  if (Mode == "off") {
-    element.classList.toggle("darkmode");
-    console.log("Darkmode is off")
-  }
-  else if (Mode == "on") {
-    console.log("Darkmode is on")
-  }
-  else {
-    localStorage.setItem("Dmode", "on")
-    ModeCheck()
-  }
+const element = document.body;
+let Mode = localStorage.getItem("Dmode");
+    if (Mode == "off") {
+        element.classList.toggle("darkmode");
+        console.log("Darkmode is off")
+    }
+    else if (Mode == "on") {
+        console.log("Darkmode is on")
+    }
+    else {
+        localStorage.setItem("Dmode", "on")
+        ModeCheck()
+    }
 }
 
 function BootingUp() {
@@ -33,8 +34,8 @@ function BootingUp() {
     const t = new Date().getHours();
     console.log(t);
     if (t >= 0 && t <= 6) {
-    tmessage = "Goede nacht";
-    console.log("Goede nacht");
+        tmessage = "Goede nacht";
+        console.log("Goede nacht");
     }
     else if (t >= 7 && t <= 12) {
         tmessage = "Goede morgen";
@@ -87,8 +88,6 @@ function CountDown() {
     var x = setInterval(function() {
         var now = new Date().getTime();
         var timeuntil = countDownDate - now;
-        var now = new Date().getTime();
-        var timeuntil = countDownDate - now;
         var days = Math.floor(timeuntil / (1000 * 60 * 60 * 24)) + "d";
         var hours = Math.floor((timeuntil % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)) + "h";
         var minutes = Math.floor((timeuntil % (1000 * 60 * 60)) / (1000 * 60)) + "m";
@@ -98,6 +97,6 @@ function CountDown() {
             clearInterval(x);
             document.getElementById("CountDownTekst").innerHTML = "Klaar";
         }
-    }, 100);
+    }, 50);
 }
 

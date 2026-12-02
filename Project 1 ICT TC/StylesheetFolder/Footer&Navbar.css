@@ -1,40 +1,4 @@
-footer {
-    background-color: var(--lowerdarkgraycolor);
-    margin: 25px;
-    border: 2px solid rgb(0, 0, 0);
-    border-radius: 50px;
-}
 
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-}
-
-.leftfooter {
-    margin-left: 20px;
-    border: 2px solid black;
-    border-radius: 50px;
-    padding: 0px 15px 0px 15px;
-    margin-bottom: 6px;
-    margin-top: 6px;
-    background-color: var(--Lightgraycolor);
-        p {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    }
-}
-
-.rightfooter {
-    margin-right: 20px;
-    border: 2px solid black;
-    border-radius: 50px;
-    padding: 0px 10px 0px 10px;
-    margin-bottom: 8px;
-    background-color: var(--Lightgraycolor);
-        p {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    }
-}
 
 header {
     background-color: var(--Lightgraycolor);
@@ -43,6 +7,8 @@ header {
     border-radius: 50px;
     position: sticky;
     top: 5px;
+    z-index: 1;
+    display: flex;
 }
 
 ol, nav, li, .NavVis {
@@ -81,8 +47,51 @@ li, .NavVis {
     }
 }
 
-header {
+footer {
+    background-color: var(--lowerdarkgraycolor);
+    margin: 25px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 50px;
+}
+
+footer {
     display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.leftfooter {
+    margin-left: 20px;
+    border: 2px solid black;
+    border-radius: 50px;
+    padding: 0px 15px 0px 15px;
+    margin-bottom: 6px;
+    margin-top: 6px;
+    background-color: var(--Lightgraycolor);
+        p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+}
+
+.rightfooter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    border: 2px solid black;
+    border-radius: 50px;
+    padding: 0px 10px 0px 10px;
+    margin-bottom: 8px;
+    background-color: var(--Lightgraycolor);
+        p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    button {
+        max-width: 150px;
+        font-size: 12px;
+    }
 }
 
 a:hover {
@@ -101,15 +110,15 @@ a:hover {
 
 .darkmode {
     p {
-    color: white;
+    color: var(--textdarkmode);
     }
 
     h1 {
-        color: white;
+        color: var(--textdarkmode);
     }
 
     td {
-        color: white;
+        color: var(--textdarkmode);
     }
 
     .mainlinks {
@@ -118,14 +127,15 @@ a:hover {
         }
     }
 
-    --Lightgraycolor: rgb(96, 96, 96);
+    --Lightgraycolor: rgb(68, 68, 68);
     --lowerdarkgraycolor: rgb(24, 24, 24);
-    --Darkgraycolor: rgb(142, 142, 142);
+    --Darkgraycolor: rgb(43, 43, 43);
     background-color: var(--bodydarkmode);
 }
 
 :root {
-    --bodydarkmode: rgb(62, 62, 62);
+    --bodydarkmode: rgb(41, 41, 41);
+    --textdarkmode: rgb(255, 255, 255);
 }
 
 @media screen and (max-width: 450px) {
@@ -168,10 +178,21 @@ a:hover {
     }
 
     .rightfooter {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
         margin-right: 5px;
         max-width: 100px;
         p {
+            margin-top: 3px;
             font-size: var(--footersizemed);
         }
-    }
+
+        button {
+            max-width: 50px;
+            max-height: 16px;
+            font-size: 5px;
+        }
+    }   
 }

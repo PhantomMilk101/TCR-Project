@@ -71,9 +71,9 @@ main {
         align-items: center;
         margin: 10px 0px 0px 0px;
         .d1 {
-        margin-top: 0px;
-        margin-left: 15px;
-        font-size: 7px;
+            margin-top: 0px;
+            margin-left: 15px;
+            font-size: 7px;
             p {
                 max-width: 100px;
             }
