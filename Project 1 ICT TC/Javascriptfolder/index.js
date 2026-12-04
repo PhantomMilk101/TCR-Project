@@ -14,17 +14,17 @@ function SwitchMode() {
 }
 
 function ModeCheck() {
-const element = document.body;
-let Mode = localStorage.getItem("Dmode");
+    const element = document.body;
+    let Mode = localStorage.getItem("Dmode");
     if (Mode == "off") {
         element.classList.toggle("darkmode");
-        console.log("Darkmode is off")
+        console.log("Darkmode is off");
     }
     else if (Mode == "on") {
-        console.log("Darkmode is on")
+        console.log("Darkmode is on");
     }
     else {
-        localStorage.setItem("Dmode", "on")
+        localStorage.setItem("Dmode", "off");
         ModeCheck()
     }
 }
@@ -37,11 +37,11 @@ function BootingUp() {
         tmessage = "Goede nacht";
         console.log("Goede nacht");
     }
-    else if (t >= 7 && t <= 12) {
+    else if (t >= 7 && t <= 11) {
         tmessage = "Goede morgen";
         console.log("Goede morgen");
     }
-    else if (t >= 13 && t <= 18) {
+    else if (t >= 12 && t <= 18) {
         tmessage = "Goede middag";
         console.log("Goede middag");
     }
@@ -99,4 +99,3 @@ function CountDown() {
         }
     }, 50);
 }
-
